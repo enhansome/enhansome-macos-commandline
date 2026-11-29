@@ -3,7 +3,7 @@
 ### Awesome macOS command-line apps!
 
 A curated list of fantastically awesome command-line software for macOS. This list was inspired by
-[Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin) ⭐ 24,366 | 🐛 275 | 📅 2024-03-26.
+[Awesome Sysadmin](https://github.com/kahun/awesome-sysadmin) ⭐ 24,363 | 🐛 275 | 📅 2024-03-26.
 
 * [Academics](#academics)
 * [Audio](#audio)
@@ -68,7 +68,7 @@ A curated list of fantastically awesome command-line software for macOS. This li
 
 *Backup software.*
 
-* [Rsync Time](https://github.com/laurent22/rsync-time-backup) ⭐ 3,611 | 🐛 115 | 🌐 Shell | 📅 2025-05-27 - Time Machine style backup with rsync.
+* [Rsync Time](https://github.com/laurent22/rsync-time-backup) ⭐ 3,610 | 🐛 115 | 🌐 Shell | 📅 2025-05-27 - Time Machine style backup with rsync.
 * [Rclone](http://rclone.org/) - A command line program to sync files and directories to the cloud.
 * [restic](https://restic.net/) - Backups done right!
 * [s3cmd](http://s3tools.org/usage) - Command Line S3 Client Software and S3 Backup.
@@ -77,8 +77,8 @@ A curated list of fantastically awesome command-line software for macOS. This li
 
 *Communication Applications.*
 
-* [mastodon](https://github.com/tootsuite/mastodon) ⭐ 50,576 | 🐛 4,629 | 🌐 Ruby | 📅 2026-11-28 - Self-hosted, globally interconnected microblogging community.
-* [tg](https://github.com/vysheng/tg) ⭐ 7,243 | 🐛 1,187 | 🌐 C | 📅 2024-04-23 - Command Line Telegram.
+* [mastodon](https://github.com/tootsuite/mastodon) ⭐ 50,591 | 🐛 4,641 | 🌐 Ruby | 📅 2026-11-29 - Self-hosted, globally interconnected microblogging community.
+* [tg](https://github.com/vysheng/tg) ⭐ 7,245 | 🐛 1,187 | 🌐 C | 📅 2024-04-23 - Command Line Telegram.
 * [RaspChat](http://beta.raspchat.com) - A chat server that can run on Raspberry Pi.
 * [The Lounge](https://thelounge.github.io/) - Self-hosted web IRC client.
 
@@ -104,17 +104,17 @@ A curated list of fantastically awesome command-line software for macOS. This li
 
 *DevOps tools and utilities.*
 
-* [Minikube](https://github.com/kubernetes/minikube) ⭐ 32,277 | 🐛 672 | 🌐 Go | 📅 2026-11-25 - Run Kubernetes locally.
+* [Minikube](https://github.com/kubernetes/minikube) ⭐ 32,280 | 🐛 672 | 🌐 Go | 📅 2026-11-29 - Run Kubernetes locally.
 * [Minishift](https://github.com/minishift/minishift) ⚠️ Archived - Run OpenShift locally.
 
 ### File Managers
 
 *File management tools and utilities.*
 
-* [nnn](https://github.com/jarun/nnn) ⭐ 22,152 | 🐛 1 | 🌐 C | 📅 2026-11-22 - The missing terminal file browser.
+* [nnn](https://github.com/jarun/nnn) ⭐ 22,155 | 🐛 1 | 🌐 C | 📅 2026-11-22 - The missing terminal file browser.
 * [ranger](https://github.com/ranger/ranger) ⭐ 17,467 | 🐛 895 | 🌐 Python | 📅 2026-11-26 - A console file manager with VI key bindings.
-* [diskonaut](https://github.com/imsnif/diskonaut) ⭐ 3,168 | 🐛 48 | 🌐 Rust | 📅 2024-03-07 - Terminal disk space navigator.
-* [modd](https://github.com/cortesi/modd) ⭐ 2,967 | 🐛 51 | 🌐 Go | 📅 2026-06-21 - A flexible tool for responding to filesystem changes.
+* [diskonaut](https://github.com/imsnif/diskonaut) ⭐ 3,169 | 🐛 48 | 🌐 Rust | 📅 2024-03-07 - Terminal disk space navigator.
+* [modd](https://github.com/cortesi/modd) ⭐ 2,968 | 🐛 51 | 🌐 Go | 📅 2026-06-21 - A flexible tool for responding to filesystem changes.
 * [ncdu](https://dev.yorhel.nl/ncdu) - A disk usage analyzer with an ncurses interface.
 
 ### Graphics
@@ -126,7 +126,7 @@ A curated list of fantastically awesome command-line software for macOS. This li
 ### Information
 
 * [neofetch](https://github.com/dylanaraps/neofetch) ⚠️ Archived - A command-line system information tool written in bash 3.2+.
-* [onefetch](https://github.com/o2sh/onefetch) ⭐ 12,092 | 🐛 63 | 🌐 Rust | 📅 2026-11-28 - A command-line Git information tool written in Rust.
+* [onefetch](https://github.com/o2sh/onefetch) ⭐ 12,094 | 🐛 61 | 🌐 Rust | 📅 2026-11-28 - A command-line Git information tool written in Rust.
 * [cpufetch](https://github.com/Dr-Noob/cpufetch) ⭐ 2,167 | 🐛 140 | 🌐 C | 📅 2025-11-01 - Simple yet fancy CPU architecture fetching tool.
 * [pfetch](https://github.com/dylanaraps/pfetch/) ⚠️ Archived - A pretty system information tool.
 
@@ -138,12 +138,12 @@ A curated list of fantastically awesome command-line software for macOS. This li
 
 ### Markdown
 
-* [glow](https://github.com/charmbracelet/glow) ⭐ 28,233 | 🐛 274 | 🌐 Go | 📅 2026-11-25 - Render markdown on the CLI, with pizzazz! 💅🏻
-* [mdp](https://github.com/visit1985/mdp) ⭐ 5,284 | 🐛 7 | 🌐 C | 📅 2026-09-09 - Markdown presentation tool.
+* [glow](https://github.com/charmbracelet/glow) ⭐ 28,246 | 🐛 275 | 🌐 Go | 📅 2026-11-25 - Render markdown on the CLI, with pizzazz! 💅🏻
+* [mdp](https://github.com/visit1985/mdp) ⭐ 5,285 | 🐛 7 | 🌐 C | 📅 2026-09-09 - Markdown presentation tool.
 
 ### Miscellaneous
 
-* [genact](https://github.com/svenstaro/genact) ⭐ 12,252 | 🐛 15 | 🌐 Rust | 📅 2026-11-02 - A nonsense activity generator
+* [genact](https://github.com/svenstaro/genact) ⭐ 12,253 | 🐛 15 | 🌐 Rust | 📅 2026-11-02 - A nonsense activity generator
 * [nb](https://xwmx.github.io/nb/) -  Note‑taking, bookmarking, archiving, knowledge-base.
 * [vice](https://sourceforge.net/projects/vice-emu/) -  Emulates the C64, C64-DTV, C128, VIC20, PET, PLUS4, and CBM-II.
 
@@ -151,9 +151,9 @@ A curated list of fantastically awesome command-line software for macOS. This li
 
 *Networking tools and utilities.*
 
-* [yt-dlp](https://github.com/yt-dlp/yt-dlp) ⭐ 211,337 | 🐛 2,796 | 🌐 Python | 📅 2026-11-24 - Download videos from YouTube.com and other video sites.
-* [Croc](https://github.com/schollz/croc) ⭐ 41,066 | 🐛 2 | 🌐 Go | 📅 2026-11-27 - Securely send things from one computer to another.
-* [homebridge](https://github.com/nfarina/homebridge) ⭐ 25,568 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-28 - HomeKit support for the impatient.
+* [yt-dlp](https://github.com/yt-dlp/yt-dlp) ⭐ 211,574 | 🐛 2,800 | 🌐 Python | 📅 2026-11-24 - Download videos from YouTube.com and other video sites.
+* [Croc](https://github.com/schollz/croc) ⭐ 41,078 | 🐛 2 | 🌐 Go | 📅 2026-11-29 - Securely send things from one computer to another.
+* [homebridge](https://github.com/nfarina/homebridge) ⭐ 25,570 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-29 - HomeKit support for the impatient.
 * [Transfer](https://github.com/dutchcoders/transfer.sh) ⭐ 15,910 | 🐛 55 | 🌐 Go | 📅 2026-11-27 - Easy file sharing from the command line.
 * [lychee](https://github.com/lycheeverse/lychee) ⭐ 4,163 | 🐛 86 | 🌐 Rust | 📅 2026-11-23 - Link checker written in Rust
 * [Hget](https://github.com/huydx/hget) ⭐ 991 | 🐛 28 | 🌐 Go | 📅 2022-10-24 - Rocket fast download accelerator.
@@ -173,7 +173,7 @@ A curated list of fantastically awesome command-line software for macOS. This li
 
 * [Tomb](https://github.com/dyne/Tomb) ⭐ 1,605 | 🐛 35 | 🌐 Shell | 📅 2026-11-14 - The Crypto Undertaker.
 * [1pass](https://github.com/georgebrock/1pass) ⭐ 987 | 🐛 25 | 🌐 HTML | 📅 2021-05-26 - A command line interface for 1Password.
-* [pass-tomb](https://github.com/roddhjav/pass-tomb) ⭐ 436 | 🐛 7 | 🌐 Shell | 📅 2026-04-07 -  Store password encrypted inside a tomb.
+* [pass-tomb](https://github.com/roddhjav/pass-tomb) ⭐ 436 | 🐛 7 | 🌐 Shell | 📅 2026-11-29 -  Store password encrypted inside a tomb.
 * [pick](https://github.com/bndw/pick) ⚠️ Archived - Minimal password manager for OS X and Linux.
 * [Ironclad](https://github.com/dmulholland/ironclad) ⭐ 124 | 🐛 1 | 🌐 Go | 📅 2026-07-10 - A command line password manager.
 * [onepw](https://github.com/mkideal/onepw) ⭐ 109 | 🐛 2 | 🌐 Go | 📅 2020-07-11 - A command line tool for managing passwords.
@@ -195,16 +195,16 @@ A curated list of fantastically awesome command-line software for macOS. This li
 
 *Tools to help you find stuff*
 
-* [ripgrep](https://github.com/BurntSushi/ripgrep) ⭐ 70,422 | 🐛 82 | 🌐 Rust | 📅 2026-11-24 - Combines the usability of The Silver Searcher with the raw speed of grep.
+* [ripgrep](https://github.com/BurntSushi/ripgrep) ⭐ 70,529 | 🐛 85 | 🌐 Rust | 📅 2026-11-24 - Combines the usability of The Silver Searcher with the raw speed of grep.
 * [Peco](https://github.com/peco/peco) ⭐ 7,912 | 🐛 4 | 🌐 Go | 📅 2026-11-28 - Simplistic interactive filtering tool.
-* [fzy](https://github.com/jhawthorn/fzy) ⭐ 3,318 | 🐛 59 | 🌐 C | 📅 2025-07-29 - A better fuzzy finder.
+* [fzy](https://github.com/jhawthorn/fzy) ⭐ 3,319 | 🐛 59 | 🌐 C | 📅 2025-07-29 - A better fuzzy finder.
 
 ### Shells
 
 *Various UNIX shells for macOS*
 
-* [powershell](https://github.com/powershell/powershell) ⭐ 56,352 | 🐛 1,716 | 🌐 C# | 📅 2026-11-27 -  Microsoft PowerShell.
-* [Nu Shell](https://github.com/nushell/nushell) ⭐ 41,159 | 🐛 685 | 🌐 Rust | 📅 2026-11-28 - A modern shell for the GitHub era.
+* [powershell](https://github.com/powershell/powershell) ⭐ 56,373 | 🐛 1,720 | 🌐 C# | 📅 2026-11-29 -  Microsoft PowerShell.
+* [Nu Shell](https://github.com/nushell/nushell) ⭐ 41,176 | 🐛 687 | 🌐 Rust | 📅 2026-11-29 - A modern shell for the GitHub era.
 * [Elvish](https://github.com/elves/elvish) ⭐ 6,401 | 🐛 350 | 🌐 Go | 📅 2026-03-31 - A friendly and expressive Unix shell.
 * [fish](https://fishshell.com/) - User-friendly command-line shell.
 * [zsh](https://www.zsh.org/) - Powerful interactive shell.
@@ -213,15 +213,15 @@ A curated list of fantastically awesome command-line software for macOS. This li
 
 *Shell Utilities for macOS.*
 
-* [alacritty](https://github.com/jwilm/alacritty) ⭐ 66,350 | 🐛 346 | 🌐 Rust | 📅 2026-11-18 - A cross-platform, GPU-accelerated terminal emulator.
-* [bat](https://github.com/sharkdp/bat) ⭐ 61,523 | 🐛 563 | 🌐 Rust | 📅 2026-11-28 - OSS cat replacement.
-* [fd](https://github.com/sharkdp/fd) ⭐ 45,259 | 🐛 202 | 🌐 Rust | 📅 2026-11-28 - Simple, fast and user-friendly alternative to find.
+* [alacritty](https://github.com/jwilm/alacritty) ⭐ 66,372 | 🐛 346 | 🌐 Rust | 📅 2026-11-18 - A cross-platform, GPU-accelerated terminal emulator.
+* [bat](https://github.com/sharkdp/bat) ⭐ 61,610 | 🐛 564 | 🌐 Rust | 📅 2026-11-28 - OSS cat replacement.
+* [fd](https://github.com/sharkdp/fd) ⭐ 45,287 | 🐛 200 | 🌐 Rust | 📅 2026-11-28 - Simple, fast and user-friendly alternative to find.
 * [upterm](https://github.com/railsware/upterm) ⚠️ Archived - A terminal emulator for the 21st century.
 * [navi](https://github.com/denisidoro/navi) ⭐ 17,904 | 🐛 131 | 🌐 Rust | 📅 2026-10-16 - An interactive cheatsheet tool for the command-line.
-* [lsd](https://github.com/Peltoche/lsd) ⭐ 16,339 | 🐛 218 | 🌐 Rust | 📅 2026-08-17 - The next gen ls command.
-* [bottom](https://github.com/ClementTsang/bottom) ⭐ 14,335 | 🐛 94 | 🌐 Rust | 📅 2026-11-28 - Yet another cross-platform graphical process/system monitor.
-* [bpytop](https://github.com/aristocratos/bpytop) ⭐ 10,932 | 🐛 99 | 🌐 Python | 📅 2025-06-01 - macOS resource monitor.
-* [colorls](https://github.com/athityakumar/colorls) ⭐ 5,154 | 🐛 88 | 🌐 Ruby | 📅 2026-07-27 - Beautify the terminal `ls` command.
+* [lsd](https://github.com/Peltoche/lsd) ⭐ 16,349 | 🐛 218 | 🌐 Rust | 📅 2026-08-17 - The next gen ls command.
+* [bottom](https://github.com/ClementTsang/bottom) ⭐ 14,352 | 🐛 89 | 🌐 Rust | 📅 2026-11-29 - Yet another cross-platform graphical process/system monitor.
+* [bpytop](https://github.com/aristocratos/bpytop) ⭐ 10,931 | 🐛 99 | 🌐 Python | 📅 2025-06-01 - macOS resource monitor.
+* [colorls](https://github.com/athityakumar/colorls) ⭐ 5,155 | 🐛 88 | 🌐 Ruby | 📅 2026-07-27 - Beautify the terminal `ls` command.
 * [zenith](https://github.com/bvaisvil/zenith) ⭐ 3,077 | 🐛 40 | 🌐 Rust | 📅 2026-10-01 - Like top or htop but with zoom-able charts, network, and disk usage.
 * [ytop](https://github.com/cjbassi/ytop) ⚠️ Archived - A TUI system monitor written in Rust.
 * [dat](https://datproject.org/) - Distributed data sharing tool.
@@ -239,12 +239,12 @@ A curated list of fantastically awesome command-line software for macOS. This li
 
 *Various security and encryption tools.*
 
-* [Ciphey](https://github.com/Ciphey/Ciphey) ⭐ 21,801 | 🐛 71 | 🌐 Rust | 📅 2026-11-06 - Decrypt data without knowing the key or cipher. Uses ML.
+* [Ciphey](https://github.com/Ciphey/Ciphey) ⭐ 21,799 | 🐛 71 | 🌐 Rust | 📅 2026-11-06 - Decrypt data without knowing the key or cipher. Uses ML.
 * [vuls](https://github.com/future-architect/vuls) ⭐ 12,371 | 🐛 98 | 🌐 Go | 📅 2026-11-27 - Go-based, agentless vulnerability scanner.
 * [MacOS Auditor](https://github.com/jipegit/OSXAuditor) ⭐ 3,129 | 🐛 9 | 🌐 JavaScript | 📅 2020-07-27 - A free MacOS computer forensics tool.
-* [SeKey](https://github.com/ntrippar/sekey) ⭐ 2,519 | 🐛 31 | 🌐 Rust | 📅 2022-11-11 - Authenticate to UNIX/Linux SSH servers using the Secure Enclave.
-* [Spoof](https://github.com/feross/spoof) ⭐ 1,867 | 🐛 14 | 🌐 JavaScript | 📅 2020-11-05 - Change your MAC address for debugging.
-* [Knox](https://github.com/pinterest/knox) ⭐ 1,273 | 🐛 10 | 🌐 Go | 📅 2026-10-13 - A secret management service.
+* [SeKey](https://github.com/ntrippar/sekey) ⭐ 2,517 | 🐛 31 | 🌐 Rust | 📅 2022-11-11 - Authenticate to UNIX/Linux SSH servers using the Secure Enclave.
+* [Spoof](https://github.com/feross/spoof) ⭐ 1,868 | 🐛 14 | 🌐 JavaScript | 📅 2020-11-05 - Change your MAC address for debugging.
+* [Knox](https://github.com/pinterest/knox) ⭐ 1,273 | 🐛 9 | 🌐 Go | 📅 2026-10-13 - A secret management service.
 * [Safe](https://github.com/starkandwayne/safe) ⭐ 422 | 🐛 19 | 🌐 Go | 📅 2024-02-16 - A CLI front-end for the Vault app.
 * [Vaulted](https://github.com/miquella/vaulted) ⭐ 258 | 🐛 34 | 🌐 Go | 📅 2024-03-20 - Spawning and storage of secure environments.
 * [bcrypt](http://bcrypt.sourceforge.net/) - Bcrypt is a cross platform file encryption utility.
@@ -253,16 +253,16 @@ A curated list of fantastically awesome command-line software for macOS. This li
 
 ### System
 
-* [fzf](https://github.com/junegunn/fzf) ⭐ 84,539 | 🐛 341 | 🌐 Go | 📅 2026-11-24 - A command-line fuzzy finder written in Go.
-* [zoxide](https://github.com/ajeetdsouza/zoxide) ⭐ 40,829 | 🐛 165 | 🌐 Rust | 📅 2026-11-25 - A faster way to navigate your filesystem.
-* [glow](https://github.com/charmbracelet/glow) ⭐ 28,233 | 🐛 274 | 🌐 Go | 📅 2026-11-25 - Render markdown on the CLI, with pizzazz!
+* [fzf](https://github.com/junegunn/fzf) ⭐ 84,641 | 🐛 341 | 🌐 Go | 📅 2026-11-24 - A command-line fuzzy finder written in Go.
+* [zoxide](https://github.com/ajeetdsouza/zoxide) ⭐ 40,855 | 🐛 166 | 🌐 Rust | 📅 2026-11-29 - A faster way to navigate your filesystem.
+* [glow](https://github.com/charmbracelet/glow) ⭐ 28,246 | 🐛 275 | 🌐 Go | 📅 2026-11-25 - Render markdown on the CLI, with pizzazz!
 * [mas-cli](https://github.com/mas-cli/mas) ⭐ 12,443 | 🐛 88 | 🌐 Swift | 📅 2026-11-24 - Mac App Store command line interface.
-* [shiori](https://github.com/RadhiFadlillah/shiori) ⭐ 11,884 | 🐛 117 | 🌐 Go | 📅 2026-10-26 - Shiori is a simple bookmarks manager written in Go.
+* [shiori](https://github.com/RadhiFadlillah/shiori) ⭐ 11,886 | 🐛 117 | 🌐 Go | 📅 2026-10-26 - Shiori is a simple bookmarks manager written in Go.
 * [progress](https://github.com/Xfennec/progress) ⭐ 8,857 | 🐛 67 | 🌐 C | 📅 2024-11-19 - Tool to show progress for cp, mv, dd.
 * [Conky](https://github.com/brndnmtthws/conky) ⭐ 8,582 | 🐛 65 | 🌐 C++ | 📅 2026-11-25 - Light-weight system monitor for X.
-* [finicky](https://github.com/johnste/finicky) ⭐ 5,318 | 🐛 57 | 🌐 TypeScript | 📅 2026-11-23 - Customize which browser to start.
-* [trash-cli](https://github.com/andreafrancia/trash-cli) ⭐ 4,644 | 🐛 86 | 🌐 Python | 📅 2026-11-27 - Command line interface to the freedesktop.org trashcan.
-* [fDupes](https://github.com/adrianlopezroche/fdupes) ⭐ 3,041 | 🐛 95 | 🌐 C | 📅 2026-04-14 - Identifying and/or deleting duplicate files.
+* [finicky](https://github.com/johnste/finicky) ⭐ 5,320 | 🐛 57 | 🌐 TypeScript | 📅 2026-11-23 - Customize which browser to start.
+* [trash-cli](https://github.com/andreafrancia/trash-cli) ⭐ 4,645 | 🐛 86 | 🌐 Python | 📅 2026-11-29 - Command line interface to the freedesktop.org trashcan.
+* [fDupes](https://github.com/adrianlopezroche/fdupes) ⭐ 3,042 | 🐛 95 | 🌐 C | 📅 2026-04-14 - Identifying and/or deleting duplicate files.
 * [cpufetch](https://github.com/Dr-Noob/cpufetch) ⭐ 2,167 | 🐛 140 | 🌐 C | 📅 2025-11-01 - Simple yet fancy CPU architecture fetching tool.
 * [CollectD](http://collectd.org/) - System statistics collection daemon.
 * [Email Archiver Pro](https://emailarchiverpro.com/) - Archiving made simple.
@@ -289,11 +289,11 @@ A curated list of fantastically awesome command-line software for macOS. This li
 
 *Version Control utilities*
 
-* [LazyGit](https://github.com/jesseduffield/lazygit) ⭐ 84,145 | 🐛 1,085 | 🌐 Go | 📅 2026-11-28 - Simple terminal UI for git commands.
-* [Refined](https://github.com/sindresorhus/refined-github) ⭐ 32,557 | 🐛 76 | 🌐 TypeScript | 📅 2026-11-27 - Browser extension that simplifies the GitHub interface.
-* [dolt](https://github.com/dolthub/dolt) ⭐ 25,010 | 🐛 690 | 🌐 Go | 📅 2026-11-25 - It's Git for Data.
+* [LazyGit](https://github.com/jesseduffield/lazygit) ⭐ 84,170 | 🐛 1,082 | 🌐 Go | 📅 2026-11-29 - Simple terminal UI for git commands.
+* [Refined](https://github.com/sindresorhus/refined-github) ⭐ 32,558 | 🐛 70 | 🌐 TypeScript | 📅 2026-11-29 - Browser extension that simplifies the GitHub interface.
+* [dolt](https://github.com/dolthub/dolt) ⭐ 25,016 | 🐛 690 | 🌐 Go | 📅 2026-11-25 - It's Git for Data.
 * [ungit](https://github.com/FredrikNoren/ungit) ⭐ 10,616 | 🐛 243 | 🌐 JavaScript | 📅 2026-09-03 - The easiest way to use git.
-* [Bit](https://github.com/chriswalz/bit) ⭐ 6,094 | 🐛 32 | 🌐 Go | 📅 2023-02-21 - Bit is a modern Git CLI.
+* [Bit](https://github.com/chriswalz/bit) ⭐ 6,095 | 🐛 32 | 🌐 Go | 📅 2023-02-21 - Bit is a modern Git CLI.
 * [GitFresh](https://github.com/imsky/git-fresh) ⭐ 509 | 🐛 5 | 🌐 Shell | 📅 2026-04-06 - Keep your Git repo fresh.
 * [Gitless](http://gitless.com/) - A simple version control system built on top of Git.
 * [Gripp]() - Preview GitHub Markdown files locally before committing them.
@@ -302,7 +302,7 @@ A curated list of fantastically awesome command-line software for macOS. This li
 
 ### Video
 
-* [Annie](https://github.com/iawia002/annie) ⭐ 31,855 | 🐛 547 | 🌐 Go | 📅 2026-03-29 - a fast, simple and clean video downloader.
+* [Annie](https://github.com/iawia002/annie) ⭐ 31,861 | 🐛 547 | 🌐 Go | 📅 2026-03-29 - a fast, simple and clean video downloader.
 
 ### Virtualization
 
@@ -336,4 +336,4 @@ Source is released under the MIT License (MIT) [license](license.md).
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
